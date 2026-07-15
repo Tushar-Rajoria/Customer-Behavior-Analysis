@@ -24,13 +24,19 @@ Some of the key questions explored in this project include:
 
 ## Tools & Technologies
 
+### Data Analysis
 - Python
 - Pandas
 - NumPy
-- MySQL
-- Power BI
-- Git & GitHub
 
+### Database
+- MySQL
+
+### Data Visualization
+- Power BI
+
+### Development Environment
+- VS Code
 ---
 
 ## Project Workflow
