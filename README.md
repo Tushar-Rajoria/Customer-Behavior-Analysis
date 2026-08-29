@@ -132,4 +132,4 @@ B.Tech Computer Science Engineering (AI)
 
 I'm passionate about using data to solve real-world business problems and continuously improving my skills in Data Analytics and Business Intelligence.
 
-If you have any suggestions or feedback about this project, feel free to connect with me.
+
